@@ -8,7 +8,7 @@
 
 ## Background
 
-<div align="center"><img src="README.assets/image-20210120162456799.png" alt="image-20210120162456799" style="zoom:50%;" /></div>
+<div align="center"><img src="https://github.com/doubleZ0108/Master-the-Mainframe-2020/blob/master/README.assets/image-20210120162456799.png" alt="image-20210120162456799" style="zoom:50%;" /></div>
 
 As a green hands student who didn't learn anything about mainframe, it's my sincerely honor to have such wonderful chance to participate in the [MTM2020](https://mtm.masterthemainframe.com). And thanks for [Prof. Zhen GAO](https://sse.tongji.edu.cn/Data/View/2840) for introducing the great competition for me!
 
@@ -18,7 +18,7 @@ In the short run, I have learned some basic knowledge about Zowe CLI, Z Open Aut
 
 And in this repo, I want to share some core materials & codes with you.
 
-<div align="center"><img src="README.assets/image-20210118162430803.png" alt="image-20210118162430803" width="75%;" /></div>
+<div align="center"><img src="https://github.com/doubleZ0108/Master-the-Mainframe-2020/blob/master/README.assets/image-20210118162430803.png" alt="image-20210118162430803" width="75%;" /></div>
 
 <br/>
 
